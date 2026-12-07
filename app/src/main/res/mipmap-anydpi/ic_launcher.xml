@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 7.x（API 24/25）没有自适应图标，用静态矢量整图兜底。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="#0B0B0F"
+        android:pathData="M26,0 L82,0 A26,26 0 0,1 108,26 L108,82 A26,26 0 0,1 82,108 L26,108 A26,26 0 0,1 0,82 L0,26 A26,26 0 0,1 26,0 z" />
+
+    <group
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:translateX="26"
+        android:translateY="26">
+        <group
+            android:translateX="-4"
+            android:translateY="-1">
+            <path
+                android:fillColor="#25F4EE"
+                android:pathData="M42,74 m-17,0 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0" />
+            <path
+                android:fillColor="#00000000"
+                android:pathData="M56,74 L56,28 C56,14 72,9 86,18"
+                android:strokeColor="#25F4EE"
+                android:strokeWidth="15"
+                android:strokeLineCap="round" />
+        </group>
+        <group
+            android:translateX="4"
+            android:translateY="1">
+            <path
+                android:fillColor="#FE2C55"
+                android:pathData="M42,74 m-17,0 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0" />
+            <path
+                android:fillColor="#00000000"
+                android:pathData="M56,74 L56,28 C56,14 72,9 86,18"
+                android:strokeColor="#FE2C55"
+                android:strokeWidth="15"
+                android:strokeLineCap="round" />
+        </group>
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M42,74 m-17,0 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M56,74 L56,28 C56,14 72,9 86,18"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="15"
+            android:strokeLineCap="round" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M88,88 m-17,0 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0" />
+        <path
+            android:fillColor="#FE2C55"
+            android:pathData="M84.5,79 h7 v9 h-7 z" />
+        <path
+            android:fillColor="#FE2C55"
+            android:pathData="M78,86 L88,100 L98,86 z" />
+    </group>
+</vector>

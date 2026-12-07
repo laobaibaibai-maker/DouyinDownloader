@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#FE2C55</color>
+    <color name="card">#1B1B21</color>
+    <color name="bg">#101013</color>
+    <color name="cover_placeholder">#26262C</color>
+</resources>

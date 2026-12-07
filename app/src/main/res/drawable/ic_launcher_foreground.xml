@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 前景层：抖音式青/红/白错位音符 + 右下角下载角标。
+     内容整体缩到 112 坐标系的 0.5 倍并居中，保证在圆形遮罩下不被裁切。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:translateX="26"
+        android:translateY="26">
+
+        <!-- 青色错位 -->
+        <group
+            android:translateX="-4"
+            android:translateY="-1">
+            <path
+                android:fillColor="#25F4EE"
+                android:pathData="M42,74 m-17,0 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0" />
+            <path
+                android:fillColor="#00000000"
+                android:pathData="M56,74 L56,28 C56,14 72,9 86,18"
+                android:strokeColor="#25F4EE"
+                android:strokeWidth="15"
+                android:strokeLineCap="round" />
+        </group>
+
+        <!-- 红色错位 -->
+        <group
+            android:translateX="4"
+            android:translateY="1">
+            <path
+                android:fillColor="#FE2C55"
+                android:pathData="M42,74 m-17,0 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0" />
+            <path
+                android:fillColor="#00000000"
+                android:pathData="M56,74 L56,28 C56,14 72,9 86,18"
+                android:strokeColor="#FE2C55"
+                android:strokeWidth="15"
+                android:strokeLineCap="round" />
+        </group>
+
+        <!-- 白色主体 -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M42,74 m-17,0 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M56,74 L56,28 C56,14 72,9 86,18"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="15"
+            android:strokeLineCap="round" />
+
+        <!-- 下载角标 -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M88,88 m-17,0 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0" />
+        <path
+            android:fillColor="#FE2C55"
+            android:pathData="M84.5,79 h7 v9 h-7 z" />
+        <path
+            android:fillColor="#FE2C55"
+            android:pathData="M78,86 L88,100 L98,86 z" />
+    </group>
+</vector>

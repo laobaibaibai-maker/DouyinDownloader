@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 单色层：Android 13+ 主题图标。系统只用这一层的剪影重新着色，
+     所以不能用「白圆 + 深色箭头」这种做法（深色会被一起染色），
+     改成音符 + 独立箭头两个纯白剪影。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:translateX="26"
+        android:translateY="26">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M42,70 m-15,0 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M54,70 L54,28 C54,14 69,9 82,17"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="14"
+            android:strokeLineCap="round" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M84,56 h8 v16 h8 l-12,16 -12,-16 h8 z" />
+    </group>
+</vector>
