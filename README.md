@@ -17,6 +17,8 @@
 <img src="docs/screenshots/downloading.png" width="23%" alt="下载中" />&nbsp;
 <img src="docs/screenshots/about.png" width="23%" alt="关于" />
 
+<sub>截图中的分享链接与作品信息已做模糊处理</sub>
+
 </div>
 
 ---
